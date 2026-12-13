@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0A0E12;
+    color: #F1F5F9;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Custom scrollbar for dark table & modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0F141A;
+}
+::-webkit-scrollbar-thumb {
+  background: #232E38;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334454;
+}
+
+.text-metallic-pink {
+  color: #f47eb8;
+  background-image: linear-gradient(
+    180deg,
+    #ffe4f3 0%,
+    #f9a8d4 28%,
+    #f472b6 55%,
+    #db2777 82%,
+    #f9a8d4 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.65));
+}
+
+/* Print Styles for Official Memo & Day-Sheet */
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    page-break-inside: avoid;
+  }
+}

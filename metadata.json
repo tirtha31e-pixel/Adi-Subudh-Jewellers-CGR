@@ -1,0 +1,6 @@
+{
+  "name": "Adi Subodh Jewellers Management System (হবিগঞ্জ)",
+  "description": "আদি সুবোধ জুয়েলার্স (হবিগঞ্জ)-এর আধুনিক লকার বক্স ও গচ্ছিত স্বর্ণ বিনিয়োগ, ১২ মাসের মুনাফা লেজার, ডে-শিট ও ক্যাশ ম্যানেজমেন্ট সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
